@@ -166,6 +166,20 @@ select option{color:var(--text);background:var(--inp)}
 .wadd input::placeholder{text-transform:none}
 @media(max-width:700px){#pg-watch .tablehead.wl2{padding-bottom:46px}.wadd{top:auto;bottom:8px;transform:none}}
 .sy{font-style:normal;color:var(--muted);font-size:10px;margin-right:6px}.fr{grid-template-columns:minmax(0,2.1fr) 1fr 1fr 1fr}.fr>span:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* Watchlist 1 table → EarningsCatalyst look (look only) */
+#pg-watch .tablewrap table.wl1 tbody tr{height:31px}
+#pg-watch .tablewrap table.wl1 td,
+#pg-watch .tablewrap table.wl1 td.n{padding:7px 8px;font-size:13px;line-height:normal;border-bottom:1px solid #262626}
+#pg-watch .tablewrap table.wl1 .ticker{font-size:13px;font-weight:600}
+#pg-watch .tablewrap table.wl1 .company{font-size:11px;color:#a3a3a3}
+#pg-watch .tablewrap table.wl1 th{font-size:11px;font-weight:600;color:#a3a3a3;letter-spacing:.3px;background:#1a1a1a;padding:7px 8px;border-bottom:1px solid #262626}
+#pg-watch .tablewrap table.wl1 th:nth-child(n+3):nth-child(-n+9){width:72px}
+#pg-watch .tablewrap table.wl1 td.pos{color:#10b981;font-weight:600}
+#pg-watch .tablewrap table.wl1 td.neg{color:#ef5350;font-weight:600}
+/* keep light theme readable */
+:root[data-theme="light"] #pg-watch .tablewrap table.wl1 td{border-bottom-color:var(--line)}
+:root[data-theme="light"] #pg-watch .tablewrap table.wl1 th{background:var(--th);border-bottom-color:var(--border);color:var(--muted)}
+:root[data-theme="light"] #pg-watch .tablewrap table.wl1 .company{color:var(--name)}
 </style></head><body><div class="app"><aside class="side" id="side"><div class="top"><button class="item on" data-page="home" id="home" title="Home"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg><span class="lb">Home</span></button><button class="item" id="collapse" title="Collapse menu"><svg class="ic cl-x" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5v14"/><path d="M18 6l-6 6 6 6"/></svg><svg class="ic cl-e" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 5v14"/><path d="M6 6l6 6-6 6"/></svg></button></div><nav>
 <div class="grp open" id="grpM"><button class="item" data-page="market" id="mkt"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><span class="lb">Market Pulse</span><span class="car">&#9660;</span></button><div class="subs" id="subs"></div></div>
 <div class="grp" id="grpB"><button class="item" data-page="breadth" id="brd"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg><span class="lb">Breadth</span><span class="car">&#9660;</span></button><div class="subs"><button class="subitem sb on" data-b="momentum">Momentum</button><button class="subitem sb" data-b="internals">Internals</button></div></div>
